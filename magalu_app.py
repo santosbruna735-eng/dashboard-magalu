@@ -53,3 +53,4 @@ with col2:
 # Conclusão
 st.markdown("### 🔎 Conclusão")
 st.write("Com base nos indicadores comparativos, **Recife apresenta melhor equilíbrio entre custo, tempo de entrega e potencial de consumo**, sendo a escolha mais estratégica para a implantação do novo Centro de Distribuição.")
+
